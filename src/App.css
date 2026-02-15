@@ -1,0 +1,17 @@
+.bgFileFolder{
+  width: 600px;
+}
+.itemRow {
+  background-color:rgb(239, 239, 239);
+  cursor: pointer;
+  padding: 6px 12px;
+  margin-bottom: 6px;   /* ✅ SPACE BETWEEN FILES/FOLDERS */
+  display: flex;
+  align-items: center;
+}
+
+.children {
+  padding-left: 20px;
+  margin-top: 4px;      /* small gap before children */
+  border-left: 1px dashed #bbb;
+}

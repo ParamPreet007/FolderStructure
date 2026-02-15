@@ -1,0 +1,46 @@
+{
+  "id": 1,
+  "name": "root",
+  "type": "folder",
+  "children": [
+    {
+      "id": 2,
+      "name": "Documents",
+      "type": "folder",
+      "children": [
+        {
+          "id": 3,
+          "name": "resume.pdf",
+          "type": "file"
+        },
+        {
+          "id": 4,
+          "name": "project.docx",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Pictures",
+      "type": "folder",
+      "children": [
+        {
+          "id": 6,
+          "name": "photo1.jpg",
+          "type": "file"
+        },
+        {
+          "id": 7,
+          "name": "photo2.png",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "notes.txt",
+      "type": "file"
+    }
+  ]
+}
